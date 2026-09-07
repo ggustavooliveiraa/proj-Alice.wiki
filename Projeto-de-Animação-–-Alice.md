@@ -1,3 +1,6 @@
+Gustavo Domingues de Oliveira - RA: 10743453
+Valter Augusto - RA:10736233
+
 ## 1. Storyboard
 
 ### Cena 1 – O problema
